@@ -1,0 +1,10 @@
+---
+
+### requirements.txt
+```txt
+opencv-python
+mediapipe>=0.10.0
+numpy
+scikit-learn
+pyttsx3
+joblib

@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "Emergency",
+    "call",
+    "food",
+    "good luck",
+    "hello",
+    "hospital",
+    "love you",
+    "no",
+    "ok",
+    "please",
+    "sorry",
+    "thank you",
+    "water",
+    "yes"
+  ],
+  "num_samples": 840,
+  "feature_dim": 126
+}
